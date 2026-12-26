@@ -14,3 +14,6 @@ spark was quite something, but lets be real it could have been way better, what'
 - will they pull it off or will it have to wait for another ysws? (who knows!)
 
 fueled by eating lots of peanuts, i present spark v2, fermion!
+
+
+note! you may have to cut a stepper motor shaft for this one!
